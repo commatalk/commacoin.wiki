@@ -34,7 +34,7 @@ or Linux
 ~/.comma
 
 Once you have the masternode.conf file open in a text editor, add the following line to it:
-<Name of Masternode(Use the name you entered earlier for simplicity)> <Unique IP address>:51472 <The result of Step 1> <Result of Step 4> <The number after the long line in Step 4>
+<Name of Masternode(Use the name you entered earlier for simplicity)> <Unique IP address>:14520<The result of Step 1> <Result of Step 4> <The number after the long line in Step 4>
 
 Substitute it with your own values and without the string “<>”
 Next, we have to configure the VPS wallet
@@ -108,7 +108,7 @@ You should see something like:
 {
     “txhash” : “334545645643534534324238908f36ff4456454dfffff51311”,
      “outputidx” : 0,
-     “netaddr” : “45.11.111.111:51472”,
+     “netaddr” : “45.11.111.111:14520”,
      “addr” : “D6fujc45645645445645R7TiCwexx1LA1”,
      “status” : 4,
      “message” : “Masternode successfully started”
