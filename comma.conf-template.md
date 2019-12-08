@@ -22,7 +22,7 @@ externalip=masternode server ip
 
 masternodeaddr=masternode server ip:14520
 
-masternodeprivkey=2aayesXUizekWNue1vEoa1GyJoShQKFexy205XYc5J5TbkrZ7XSUeTx
+masternodeprivkey=pk by wallet-debug-console-masternode genkey
 
 staking=1
 
